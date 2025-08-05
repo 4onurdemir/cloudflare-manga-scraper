@@ -1,0 +1,19 @@
+{
+    "manifest_version": 3,
+    "name": "Image Downloader",
+    "version": "3.3.0",
+    "description": "Sayfadaki resimleri indir ve kullanıcı etkileşimlerini logla.",
+    "permissions": [
+        "downloads",
+        "scripting",
+        "activeTab",
+        "storage"
+    ],
+    "host_permissions": [
+        "<all_urls>"
+    ],
+    "action": {
+        "default_popup": "popup.html",
+        "default_icon": "icons/icon.png"
+    }
+}

@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+    <meta charset="UTF-8" />
+    <title>Spand Görsel İndirici</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Spand</h1>
+            <p class="subtitle">Görsel İndirici</p>
+        </header>
+
+        <div class="tab-buttons">
+            <button class="tab-button active" data-tab="all-images">Tüm Görseller</button>
+            <button class="tab-button" data-tab="menu-images">Menü Görselleri</button>
+        </div>
+
+        <div class="tab-content active" id="all-images">
+            <div class="form-group">
+                <label for="startIndex">Başlangıç No</label>
+                <input id="startIndex" type="number" placeholder="Örn. 1" />
+            </div>
+            <button id="download">Tüm Görselleri İndir</button>
+        </div>
+
+        <div class="tab-content" id="menu-images">
+            <button id="downloadMenu">Menü Görsellerini İndir</button>
+        </div>
+        <br>
+        <div class="form-group consent-group">
+            <input type="checkbox" id="consent" required />
+            <label for="consent">
+                Anonim kullanım verilerimin toplanmasını onaylıyorum.
+            </label>
+        </div>
+
+        <div class="spinner" id="spinner"></div>
+        <div class="message" id="message"></div>
+    </div>
+
+    <script src="libs/jszip.min.js"></script>
+    <script src="popup.js"></script>
+</body>
+
+</html>
